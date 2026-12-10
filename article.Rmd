@@ -1,6 +1,6 @@
 ---
 title: "When Positive Relational Experiences Backfire: Exposure to Forgiving, Consistently Trusting Agents Lowers Subsequent Reciprocity"
-author: "Ismail Guennouni^1,2,3,4^*, Georgia Koppe^1,2,3^$^\\dagger$, Christoph Korn^4^$^\\dagger$"
+author: "Ismail Guennouni^1,2,3^*, Georgia Koppe^1,2,4,5^$^\\dagger$, Christoph Korn^3,6^$^\\dagger$"
 abstract: |
 bibliography: "bib/exposure.bib"
 csl: apa.csl
@@ -12,8 +12,6 @@ output:
     number_sections: false
 header-includes:
   - \usepackage{lscape}
-  - \usepackage{lineno}
-  - \linenumbers
   - \clubpenalty=10000
   - \widowpenalty=10000
 editor_options: 
@@ -23,26 +21,30 @@ editor_options:
 
 \small
 
-^1^ *Department of Psychiatry and Psychotherapy, Central Institute of
-Mental Health, Medical Faculty Mannheim, Heidelberg University,
-Mannheim, Germany*
+^1^ *Interdisciplinary Center for Scientific Computing, Heidelberg
+University, Heidelberg, Germany*
 
-^2^ *Interdisciplinary Center for Scientific Computing, Faculty of
-Mathematics and Computer Science, Heidelberg University, Heidelberg,
+^2^ *Hector Institute for AI in Psychiatry, Central Institute of Mental
+Health (CIMH), Mannheim, Germany*
+
+^3^ *Section Social Neuroscience, Department of Psychiatry and
+Psychotherapy, Heidelberg University, Heidelberg, Germany*
+
+^4^ *Department of Psychiatry and Psychotherapy, CIMH, Mannheim,
 Germany*
 
-^3^ *Hector Institute for AI in Psychiatry, Central Institute of Mental
-Health, Medical Faculty Mannheim, Heidelberg University, Mannheim,
-Germany*
+^5^ *Hertie Institute for AI in Brain Health, University of Tübingen,
+Tübingen, Germany*
 
-^4^ *Department of General Psychiatry, Section Social Neuroscience,
-Heidelberg University, Germany*
+^6^ *German Center for Mental Health (DZPG), partner site
+Mannheim/Heidelberg/Ulm, Heidelberg, Germany*
 
 $^\dagger$ *Joint last author*
 
-^\*^ *Corresponding author. Address: Central Institute of Mental Health,
-J5, Mannheim, Germany. Email:
-[ismail.guennouni\@zi-mannheim.de](mailto:ismail.guennouni@zi-mannheim.de){.email}. ORCID: [0000-0002-1096-4714](https://orcid.org/0000-0002-1096-4714)*
+^\*^ *Corresponding author. Address: Interdisciplinary Center for
+Scientific Computing, Heidelberg University, Im Neuenheimer Feld 205,
+69120 Heidelberg, Germany. Email:
+[ismail.guennouni\@iwr.uni-heidelberg.de](mailto:ismail.guennouni@iwr.uni-heidelberg.de){.email}. ORCID: [0000-0002-1096-4714](https://orcid.org/0000-0002-1096-4714)*
 
 **Abstract:**
 
@@ -561,7 +563,7 @@ lapse (randomly chosen between 5 and 10 seconds).
 
 The computerized investor consisted of a hidden Markov model (HMM)
 trained on an independent existing behavioral RTG data set of human
-investors. This data-driven approach thus sought to learn an investor
+investors [@guennouni_impact_2024; @guennouni_price_2026]. This data-driven approach thus sought to learn an investor
 strategy that mimics human-like interactions. The data set used for
 training consists of 381 ten round games with the same player (full
 details can be found in the Supplementary Information). The HMM was fitted to the behavior of healthy investors, while the trustees
@@ -2233,7 +2235,7 @@ exposed to the idealized partner rated their opponent in the post-exposure phase
 in rating is a negative contrast effect, whereby evaluation of a person
 or situation is skewed by comparison with a recently encountered, more
 favorable one, so that ordinary behavior seems less favorable
-[@kobre_negative_1972]. As the most recently faced opponents were more forgiving and invested more, this negative contrast effect may have trumped any learning transfer from the exposure [@zentall_within-trial_2005]. This pattern is
+[@kobre_negative_1972]. As the most recently faced opponents were more forgiving and invested more, this negative contrast effect may have trumped any learning transfer from the exposure [@zentall_within-trial_2005; @guennouni_transfer_2022]. This pattern is
 conceptually related to findings from norm-training paradigms in
 economic exchange, where pre-adaptation to different partner profiles
 produces contrast effects on subsequent judgments of unrelated partners
@@ -2302,12 +2304,16 @@ approved the final version of the manuscript for submission.
 
 # Funding {.unnumbered}
 
-This study was supported by the Federal Ministry of Science, Education,
-and Culture (MWK) of the state of Baden-Württemberg within the AI Health
-Innovation Cluster Initiative, the German Research Foundation (DFG)
-within the Excellence Strategy EXC 2181/1 – 390900948 (STRUCTURES), and
-the Hector II foundation. I. Guennouni was supported by a research
-fellowship from the AI Health Innovation Cluster.
+This study was supported by the Baden-Württemberg Ministry of Science as
+part of the Excellence Strategy of the German Federal and State
+Governments, the Federal Ministry of Research, Technology and Space
+(BMFTR) under the neuroAI initiative (grant 01GQ2509B), and the Hector
+II foundation. I. Guennouni was supported by a research fellowship from
+the AI Health Innovation Cluster. C. W. Korn was supported by the Emmy
+Noether Research Group grant (392443797) from the German Research
+Foundation (DFG). This project was endorsed by the German Center for
+Mental Health (DZPG). For the publication fee, we acknowledge
+financial support by Heidelberg University.
 
 # Competing interests statement {.unnumbered}
 
