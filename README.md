@@ -66,6 +66,12 @@ Note: The first render of `article.Rmd` takes several minutes because the statis
 
 - **`d_finished.RData`**: The main analysis dataset containing trial-level trust game data for 206 participants across all experimental phases. Participants are identified by a neutral code (`id`, P001–P206). Key variables include `condition.f` (Control/Manipulation), `high_RS` (low RS/high RS group), `gameNum.f` (game phase), `investment`, `returns`, and `investorState` (latent HMM state).
 
+## Citation
+
+If you use these data or this code, please cite the article and this archive:
+
+Guennouni, I., Koppe, G., & Korn, C. (2026). *Data, code and manuscript for: When Positive Relational Experiences Backfire: Exposure to Forgiving, Consistently Trusting Agents Lowers Subsequent Reciprocity* (Version 1.0.0) [Data set]. Zenodo. <https://doi.org/10.5281/zenodo.25052511>
+
 ## License
 
 The manuscript, supplementary information, data, figures and analysis code in this repository are licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/) (see `LICENSE`).

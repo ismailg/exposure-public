@@ -2333,7 +2333,7 @@ Guennouni.
 
 Preregistration: The hypotheses and methods were not preregistered. The primary hypothesis, based on attachment theory, predicted that forgiveness exposure would increase cooperation. The alternative predictions regarding contrast effects and RS-specific updating biases were incorporated into the theoretical framework following initial data analysis, though both perspectives were grounded in existing literature. The analysis plan was not preregistered. The participant-level analyses of the RS × responsiveness interaction and the event-study trajectory contrasts were added during peer review and are exploratory. Data-processing correction: during peer review we corrected a duplication of one participant's rounds in the data file and recomputed all statistics from the corrected data; no conclusion changed. Materials, data, and analysis
 scripts: All study materials, primary data, and analysis scripts are
-publicly available at <https://github.com/ismailg/exposure-public>.
+publicly available at <https://github.com/ismailg/exposure-public> and archived at <https://doi.org/10.5281/zenodo.25052511>.
 
 
 # References
