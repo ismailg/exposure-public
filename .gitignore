@@ -1,0 +1,10 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.DS_Store
+*.log
+article.tex
+article_cache/
+article_files/
+supplement_files/

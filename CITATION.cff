@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite the article and this repository."
+title: "Data, code and manuscript for: When Positive Relational Experiences Backfire: Exposure to Forgiving, Consistently Trusting Agents Lowers Subsequent Reciprocity"
+type: dataset
+authors:
+  - family-names: Guennouni
+    given-names: Ismail
+    orcid: "https://orcid.org/0000-0002-1096-4714"
+  - family-names: Koppe
+    given-names: Georgia
+  - family-names: Korn
+    given-names: Christoph
+version: "1.0.0"
+date-released: "2026-12-10"
+license: CC-BY-4.0
+repository-code: "https://github.com/ismailg/exposure-public"
+keywords:
+  - trust game
+  - rejection sensitivity
+  - cooperation
+  - reciprocity
+  - hidden Markov models
